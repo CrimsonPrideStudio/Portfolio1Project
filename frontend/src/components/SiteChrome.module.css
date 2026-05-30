@@ -8,7 +8,7 @@
   position: relative;
   overflow: hidden;
   padding: 0;
-  border: 1.5px solid rgba(148, 163, 184, 0.15);
+  border: 1.5px solid transparent;
   background: #ffffff;
   border-radius: 24px;
   display: flex;
@@ -21,7 +21,7 @@
 .projectCard:hover,
 .projectCard:focus-within {
   transform: translateY(-8px);
-  border-color: transparent;
+  border-color: rgba(178, 142, 230, 0.4);
   box-shadow: 
     0 30px 60px -15px rgba(15, 23, 42, 0.08), 
     0 0 50px -10px rgba(178, 142, 230, 0.12);
@@ -169,7 +169,7 @@
   padding: 40px 36px;
   border-radius: 28px;
   background: linear-gradient(135deg, #ffffff 0%, #fdfcff 100%);
-  border: 1.5px solid rgba(148, 163, 184, 0.15);
+  border: 1.5px solid transparent;
   box-shadow: 0 10px 30px -10px rgba(15, 23, 42, 0.04);
   transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.3s;
   overflow: hidden;
@@ -193,7 +193,7 @@
 .testimonialCard:hover,
 .testimonialCard:focus-within {
   transform: translateY(-6px);
-  border-color: transparent;
+  border-color: rgba(178, 142, 230, 0.4);
   box-shadow: 
     0 25px 50px -12px rgba(15, 23, 42, 0.08),
     0 0 40px -10px rgba(178, 142, 230, 0.12);
@@ -255,7 +255,7 @@
   z-index: 2;
   padding: 32px 24px;
   background: #ffffff;
-  border: 1.5px solid rgba(148, 163, 184, 0.15);
+  border: 1.5px solid transparent;
   border-radius: 24px;
   transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.3s;
   box-shadow: 0 8px 30px -8px rgba(15, 23, 42, 0.03);
@@ -264,7 +264,7 @@
 .timelineCard:hover,
 .timelineCard:focus-within {
   transform: translateY(-6px);
-  border-color: transparent;
+  border-color: rgba(178, 142, 230, 0.4);
   box-shadow: 
     0 25px 45px -12px rgba(15, 23, 42, 0.06),
     0 0 30px -10px rgba(178, 142, 230, 0.1);
