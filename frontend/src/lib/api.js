@@ -16,7 +16,7 @@ export async function apiRequest(path, options = {}) {
     error.status = response.status;
     error.payload = payload;
     throw error;
-  }
+  } 
 
   return payload;
 }
